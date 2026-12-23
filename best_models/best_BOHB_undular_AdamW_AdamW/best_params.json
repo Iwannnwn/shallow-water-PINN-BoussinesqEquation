@@ -1,0 +1,12 @@
+{
+    "n_layers": 4,
+    "activation": "tanh",
+    "units_layer_0": 92,
+    "units_layer_1": 48,
+    "units_layer_2": 38,
+    "units_layer_3": 42,
+    "lr_phase1": 0.005048036378127499,
+    "lr_phase2": 0.0009704304257330915,
+    "weight_decay_phase1": 0.00021343509451674162,
+    "weight_decay_phase2": 2.233431324170881e-07
+}

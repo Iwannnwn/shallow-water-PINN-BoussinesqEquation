@@ -1,0 +1,97 @@
+{
+  "run_tag": "BO_undular_AdamW_LBFGS",
+  "country_iso": "IDN",
+  "tracking_mode": "machine",
+  "hpo_search": {
+    "phase": "hpo_search",
+    "wall_time_s": 14272.762436949008,
+    "duration": 14272.765483402009,
+    "emissions": 0.21054913136476514,
+    "energy_consumed": 0.3114950066867255,
+    "cpu_energy": 0.0290194440154886,
+    "gpu_energy": 0.203194478666564,
+    "ram_energy": 0.0792810840046732,
+    "cpu_power": 7.3204240648907,
+    "gpu_power": 51.20673154216081,
+    "ram_power": 20.0,
+    "country_name": "Indonesia",
+    "cpu_model": "Intel(R) Core(TM) i9-14900K",
+    "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+    "gpu_count": 1,
+    "tracking_mode": "machine",
+    "codecarbon_version": "3.3.2"
+  },
+  "per_seed": [
+    {
+      "phase": "seed_1042",
+      "wall_time_s": 177.26465296199603,
+      "duration": 177.27491092099808,
+      "emissions": 0.002537247175722017,
+      "energy_consumed": 0.0037537073691279,
+      "cpu_energy": 0.0003994814108166,
+      "gpu_energy": 0.0023695507845278,
+      "ram_energy": 0.0009846751737834,
+      "cpu_power": 8.134126920448654,
+      "gpu_power": 44.41959096207224,
+      "ram_power": 20.0,
+      "country_name": "Indonesia",
+      "cpu_model": "Intel(R) Core(TM) i9-14900K",
+      "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+      "gpu_count": 1,
+      "tracking_mode": "machine",
+      "codecarbon_version": "3.3.2"
+    },
+    {
+      "phase": "seed_1043",
+      "wall_time_s": 202.9580478979915,
+      "duration": 202.9666473599937,
+      "emissions": 0.002968384789287244,
+      "energy_consumed": 0.0043915500092276,
+      "cpu_energy": 0.0005369362193002,
+      "gpu_energy": 0.0027272516262439,
+      "ram_energy": 0.0011273621636834,
+      "cpu_power": 9.607468071412187,
+      "gpu_power": 45.13977790269984,
+      "ram_power": 20.0,
+      "country_name": "Indonesia",
+      "cpu_model": "Intel(R) Core(TM) i9-14900K",
+      "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+      "gpu_count": 1,
+      "tracking_mode": "machine",
+      "codecarbon_version": "3.3.2"
+    },
+    {
+      "phase": "seed_1044",
+      "wall_time_s": 196.94134996600042,
+      "duration": 196.94502856199688,
+      "emissions": 0.002840078882633103,
+      "energy_consumed": 0.0042017289969436,
+      "cpu_energy": 0.0004825595765407,
+      "gpu_energy": 0.0026251937668198,
+      "ram_energy": 0.0010939756535831,
+      "cpu_power": 9.15195789847572,
+      "gpu_power": 44.85789614587107,
+      "ram_power": 20.0,
+      "country_name": "Indonesia",
+      "cpu_model": "Intel(R) Core(TM) i9-14900K",
+      "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+      "gpu_count": 1,
+      "tracking_mode": "machine",
+      "codecarbon_version": "3.3.2"
+    }
+  ],
+  "per_run_summary": {
+    "cc_energy_consumed_per_run": {
+      "mean": 0.0041156621250997,
+      "std": 0.00032751555414069195
+    },
+    "cc_emissions_per_run": {
+      "mean": 0.0027819036158807883,
+      "std": 0.00022137791602586972
+    },
+    "cc_duration_per_run": {
+      "mean": 192.39552894766288,
+      "std": 13.436509605114065
+    }
+  }
+}

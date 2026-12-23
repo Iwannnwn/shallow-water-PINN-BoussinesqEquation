@@ -1,0 +1,12 @@
+{
+    "n_layers": 4,
+    "activation": "swish",
+    "units_layer_0": 126,
+    "units_layer_1": 33,
+    "units_layer_2": 34,
+    "units_layer_3": 120,
+    "lr_adamw": 0.0029255425810910765,
+    "weight_decay_adamw": 1.271124000730177e-07,
+    "lbfgs_memory": 20,
+    "lbfgs_tol": 3.299263281612618e-09
+}

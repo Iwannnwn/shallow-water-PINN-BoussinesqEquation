@@ -1,0 +1,12 @@
+{
+    "n_layers": 4,
+    "activation": "tanh",
+    "units_layer_0": 110,
+    "units_layer_1": 109,
+    "units_layer_2": 43,
+    "units_layer_3": 63,
+    "lr_adamw": 0.006542968016869528,
+    "weight_decay_adamw": 1.5029801079270134e-07,
+    "lbfgs_memory": 18,
+    "lbfgs_tol": 1.3447943446745945e-09
+}

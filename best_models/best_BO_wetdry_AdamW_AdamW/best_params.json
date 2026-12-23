@@ -1,0 +1,13 @@
+{
+    "n_layers": 5,
+    "activation": "swish",
+    "units_layer_0": 64,
+    "units_layer_1": 38,
+    "units_layer_2": 44,
+    "units_layer_3": 121,
+    "units_layer_4": 86,
+    "lr_phase1": 0.002926627584652742,
+    "lr_phase2": 1.017220693659511e-05,
+    "weight_decay_phase1": 2.616689284303489e-06,
+    "weight_decay_phase2": 3.9619490196645975e-06
+}

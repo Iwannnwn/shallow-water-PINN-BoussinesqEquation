@@ -1,0 +1,8 @@
+{
+  "run_tag": "BO_wetwet_AdamW_AdamW",
+  "n_trials_complete": 60,
+  "spearman_rho": 0.007224228952486803,
+  "p_value": 0.9563119977816167,
+  "best_trial_by_loss": 57,
+  "best_trial_by_val": 26
+}

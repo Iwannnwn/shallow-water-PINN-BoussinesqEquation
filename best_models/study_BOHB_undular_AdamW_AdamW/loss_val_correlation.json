@@ -1,0 +1,8 @@
+{
+  "run_tag": "BOHB_undular_AdamW_AdamW",
+  "n_trials_complete": 15,
+  "spearman_rho": 0.7035714285714285,
+  "p_value": 0.0034243370890839593,
+  "best_trial_by_loss": 41,
+  "best_trial_by_val": 45
+}

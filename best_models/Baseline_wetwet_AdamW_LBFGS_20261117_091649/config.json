@@ -1,0 +1,349 @@
+{
+  "run_tag": "Baseline_wetwet_AdamW_LBFGS",
+  "baseline": {
+    "widths": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "activation": "swish",
+    "epochs_phase1": 1000,
+    "lr_adamw": 0.001,
+    "wd_adamw": 0.0001,
+    "lbfgs_max_iter": 500,
+    "lbfgs_memory": 10,
+    "lbfgs_tol": 1e-08
+  },
+  "loss_weights": {
+    "pde": 1.0,
+    "ic": 10.0,
+    "bc": 5.0,
+    "data": 0.5
+  },
+  "data_times": [
+    2.5,
+    7.5,
+    12.5
+  ],
+  "val_times": [
+    4.0,
+    9.0,
+    14.0
+  ],
+  "test_times": [
+    1.0,
+    5.0,
+    10.0,
+    15.0
+  ],
+  "data_frac": 0.15,
+  "n_data": 138,
+  "collocation": {
+    "NT": 150,
+    "NX": 150
+  },
+  "n_bc": 100,
+  "seeds": [
+    1042,
+    1043,
+    1044
+  ],
+  "runs": [
+    {
+      "final": {
+        "total": 0.07333448529243469,
+        "pde": 0.0007658166578039527,
+        "ic": 0.004678431898355484,
+        "bc": 0.00013791874516755342,
+        "data": 0.05018952116370201,
+        "val": 0.05760990083217621
+      },
+      "training_time": 127.753432745,
+      "lbfgs_loss_evaluations": 63,
+      "lbfgs_iterations": 5,
+      "lbfgs_status": 0,
+      "lbfgs_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "emissions": {
+        "phase": "seed_1042",
+        "wall_time_s": 129.09192019,
+        "duration": 129.095129551,
+        "emissions": 0.0038686819969173626,
+        "energy_consumed": 0.0057234865643347,
+        "cpu_energy": 0.0002833719129787,
+        "gpu_energy": 0.0047230182228559,
+        "ram_energy": 0.0007170964285,
+        "cpu_power": 8.526545830831257,
+        "gpu_power": 118.84817599805147,
+        "ram_power": 20.0,
+        "country_name": "Indonesia",
+        "cpu_model": "Intel(R) Core(TM) i9-14900K",
+        "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+        "gpu_count": 1,
+        "tracking_mode": "machine",
+        "codecarbon_version": "3.3.2"
+      },
+      "seed": 1042,
+      "metrics": [
+        {
+          "t": 1.0,
+          "rmse_h": 0.05733347794980801,
+          "rmse_u": 0.13584028645481686,
+          "rmse_u_wet": 0.13584028645481686,
+          "nrmse_h": 0.11466695577883064,
+          "nrmse_u": 0.11298988791001842,
+          "min_h_pinn": 0.45154061913490295,
+          "mass_err": 0.006198110720233672
+        },
+        {
+          "t": 5.0,
+          "rmse_h": 0.05562844259268551,
+          "rmse_u": 0.2591334083544488,
+          "rmse_u_wet": 0.2591334083544488,
+          "nrmse_h": 0.11125688518537102,
+          "nrmse_u": 0.23989621345475717,
+          "min_h_pinn": 0.45911040902137756,
+          "mass_err": 0.02611743899044086
+        },
+        {
+          "t": 10.0,
+          "rmse_h": 0.05190762169651737,
+          "rmse_u": 0.23340568091574462,
+          "rmse_u_wet": 0.23340568091574462,
+          "nrmse_h": 0.10381524339303475,
+          "nrmse_u": 0.2185345801897102,
+          "min_h_pinn": 0.4848591387271881,
+          "mass_err": -0.007655525181632659
+        },
+        {
+          "t": 15.0,
+          "rmse_h": 0.06791264883909998,
+          "rmse_u": 0.21817805699809484,
+          "rmse_u_wet": 0.21817805699809484,
+          "nrmse_h": 0.13582529767819995,
+          "nrmse_u": 0.20775856673690388,
+          "min_h_pinn": 0.5337616801261902,
+          "mass_err": 0.0061425808068853865
+        }
+      ],
+      "mean_rmse_h": 0.05819554776952772,
+      "mean_rmse_u": 0.21163935818077628,
+      "mean_rmse_u_wet": 0.21163935818077628,
+      "mean_nrmse_h": 0.1163910955088591,
+      "mean_nrmse_u": 0.1947948120728474,
+      "mean_mass_err": 0.007700651333981815,
+      "min_h_pinn": 0.45154061913490295
+    },
+    {
+      "final": {
+        "total": 0.07009324431419373,
+        "pde": 0.0006834308733232319,
+        "ic": 0.0050009978003799915,
+        "bc": 4.041514330310747e-05,
+        "data": 0.038395531475543976,
+        "val": 0.0555485300719738
+      },
+      "training_time": 117.21667099999996,
+      "lbfgs_loss_evaluations": 21,
+      "lbfgs_iterations": 3,
+      "lbfgs_status": 0,
+      "lbfgs_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "emissions": {
+        "phase": "seed_1043",
+        "wall_time_s": 117.29187130000003,
+        "duration": 117.29495081500004,
+        "emissions": 0.0036173878874023726,
+        "energy_consumed": 0.0053517117685124,
+        "cpu_energy": 0.0002265487581975,
+        "gpu_energy": 0.004473668023376,
+        "ram_energy": 0.0006514949869388,
+        "cpu_power": 7.221405743476621,
+        "gpu_power": 122.1264774629986,
+        "ram_power": 20.0,
+        "country_name": "Indonesia",
+        "cpu_model": "Intel(R) Core(TM) i9-14900K",
+        "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+        "gpu_count": 1,
+        "tracking_mode": "machine",
+        "codecarbon_version": "3.3.2"
+      },
+      "seed": 1043,
+      "metrics": [
+        {
+          "t": 1.0,
+          "rmse_h": 0.05881071067432668,
+          "rmse_u": 0.1353771975441284,
+          "rmse_u_wet": 0.1353771975441284,
+          "nrmse_h": 0.11762142122475586,
+          "nrmse_u": 0.1126046975848459,
+          "min_h_pinn": 0.4571327269077301,
+          "mass_err": -0.0009018093444624735
+        },
+        {
+          "t": 5.0,
+          "rmse_h": 0.04193229333512937,
+          "rmse_u": 0.24615875050729663,
+          "rmse_u_wet": 0.24615875050729663,
+          "nrmse_h": 0.08386458667025874,
+          "nrmse_u": 0.2278847506790065,
+          "min_h_pinn": 0.46452799439430237,
+          "mass_err": -0.004138226100080828
+        },
+        {
+          "t": 10.0,
+          "rmse_h": 0.051087359576316174,
+          "rmse_u": 0.188706760686554,
+          "rmse_u_wet": 0.188706760686554,
+          "nrmse_h": 0.10217471915263235,
+          "nrmse_u": 0.17668358612266483,
+          "min_h_pinn": 0.4780203402042389,
+          "mass_err": 0.0015658547901563225
+        },
+        {
+          "t": 15.0,
+          "rmse_h": 0.06278351524653543,
+          "rmse_u": 0.30160793722618634,
+          "rmse_u_wet": 0.30160793722618634,
+          "nrmse_h": 0.12556703049307086,
+          "nrmse_u": 0.2872041011673952,
+          "min_h_pinn": 0.5463119745254517,
+          "mass_err": -0.010043015568057095
+        }
+      ],
+      "mean_rmse_h": 0.05365346970807691,
+      "mean_rmse_u": 0.21796266149104138,
+      "mean_rmse_u_wet": 0.21796266149104138,
+      "mean_nrmse_h": 0.10730693938517943,
+      "mean_nrmse_u": 0.2010942838884781,
+      "mean_mass_err": -0.0033792990556110185,
+      "min_h_pinn": 0.4571327269077301
+    },
+    {
+      "final": {
+        "total": 0.07020856440067291,
+        "pde": 0.0009679141803644598,
+        "ic": 0.004897352308034897,
+        "bc": 4.283195085008629e-05,
+        "data": 0.04010594263672829,
+        "val": 0.06077231466770172
+      },
+      "training_time": 119.081816506,
+      "lbfgs_loss_evaluations": 27,
+      "lbfgs_iterations": 5,
+      "lbfgs_status": 0,
+      "lbfgs_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "emissions": {
+        "phase": "seed_1044",
+        "wall_time_s": 119.15609471599998,
+        "duration": 119.15918751799995,
+        "emissions": 0.003675708446402653,
+        "energy_consumed": 0.0054379935916575,
+        "cpu_energy": 0.0002336454495357,
+        "gpu_energy": 0.0045425169673439,
+        "ram_energy": 0.0006618311747777,
+        "cpu_power": 7.015879073115199,
+        "gpu_power": 122.02638674037728,
+        "ram_power": 20.0,
+        "country_name": "Indonesia",
+        "cpu_model": "Intel(R) Core(TM) i9-14900K",
+        "gpu_model": "1 x NVIDIA GeForce RTX 4090",
+        "gpu_count": 1,
+        "tracking_mode": "machine",
+        "codecarbon_version": "3.3.2"
+      },
+      "seed": 1044,
+      "metrics": [
+        {
+          "t": 1.0,
+          "rmse_h": 0.05836304549321286,
+          "rmse_u": 0.1366476673827907,
+          "rmse_u_wet": 0.1366476673827907,
+          "nrmse_h": 0.11672609086347133,
+          "nrmse_u": 0.11366145510803662,
+          "min_h_pinn": 0.4474625289440155,
+          "mass_err": 0.0017783685822958736
+        },
+        {
+          "t": 5.0,
+          "rmse_h": 0.0521806170631417,
+          "rmse_u": 0.2513773395809596,
+          "rmse_u_wet": 0.2513773395809596,
+          "nrmse_h": 0.1043612341262834,
+          "nrmse_u": 0.23271592920707845,
+          "min_h_pinn": 0.4499041736125946,
+          "mass_err": 0.026758794805255472
+        },
+        {
+          "t": 10.0,
+          "rmse_h": 0.049156424025923365,
+          "rmse_u": 0.19817300391847384,
+          "rmse_u_wet": 0.19817300391847384,
+          "nrmse_h": 0.09831284805184673,
+          "nrmse_u": 0.18554670154704067,
+          "min_h_pinn": 0.4842855632305145,
+          "mass_err": -0.002044768079743259
+        },
+        {
+          "t": 15.0,
+          "rmse_h": 0.08950838001354093,
+          "rmse_u": 0.3339057074059357,
+          "rmse_u_wet": 0.3339057074059357,
+          "nrmse_h": 0.17901676002708186,
+          "nrmse_u": 0.3179594325406196,
+          "min_h_pinn": 0.5127136707305908,
+          "mass_err": -0.0343404548823122
+        }
+      ],
+      "mean_rmse_h": 0.062302116648954714,
+      "mean_rmse_u": 0.23002592957203996,
+      "mean_rmse_u_wet": 0.23002592957203996,
+      "mean_nrmse_h": 0.12460423326717082,
+      "mean_nrmse_u": 0.21247087960069383,
+      "mean_mass_err": -0.001962014893626029,
+      "min_h_pinn": 0.4474625289440155
+    }
+  ],
+  "summary": {
+    "mean_rmse_h": {
+      "mean": 0.058050378042186455,
+      "std": 0.004326150617383888
+    },
+    "mean_rmse_u": {
+      "mean": 0.21987598308128586,
+      "std": 0.009341418602775533
+    },
+    "mean_rmse_u_wet": {
+      "mean": 0.21987598308128586,
+      "std": 0.009341418602775533
+    },
+    "mean_nrmse_h": {
+      "mean": 0.11610075605373645,
+      "std": 0.008652301234896694
+    },
+    "mean_nrmse_u": {
+      "mean": 0.2027866585206731,
+      "std": 0.008958735386985127
+    },
+    "training_time": {
+      "mean": 121.35064008366665,
+      "std": 5.62285579911633
+    },
+    "cc_energy_consumed_per_run": {
+      "mean": 0.0055043973081682004,
+      "std": 0.00019457958494406178
+    },
+    "cc_emissions_per_run": {
+      "mean": 0.0037205927769074624,
+      "std": 0.0001315223734308414
+    },
+    "cc_duration_per_run": {
+      "mean": 121.84975596133334,
+      "std": 6.3435339883682005
+    }
+  },
+  "emissions_setup": {
+    "country_iso": "IDN",
+    "tracking_mode": "machine",
+    "measure_power_secs": 15
+  }
+}
